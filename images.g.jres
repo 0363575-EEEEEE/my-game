@@ -1,0 +1,22 @@
+{
+    "image1": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAiIgIAAAAAIhIiIgIAACAiIiISAgAAICEiEiICAAAiIiEhIgEAACIhISISAgAgIiIiISECACAiEiIiIgEAICIiIiIhAgAAEiIhISICAAAgISIiIQAAAAAiIiIiAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "nulll"
+    },
+    "image2": {
+        "data": "hwQKAAgAAACwy8wMGxERyxsREcsbERHLu93dzbvd3c0bERHLGxERyxsREcuwu8sM",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "myImage"
+    },
+    "image3": {
+        "data": "hwQQABAAAAAAAAAAALALAAAAAP3fv7sAAAAA//+/uwsAAADfAL27AAAA8P8AsAsAAAAi8v//AAAg///y/w8AAP////L/DwAA8v8i8gD/AAAA//8PAAAAAAAA3w8AAAALAAAA//3du7sAAAD//927uwAAAAD/37u7AAAAAAAAAAsAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "mitchell when he is trying to look nice"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myImages"
+    }
+}
